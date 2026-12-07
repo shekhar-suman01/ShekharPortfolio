@@ -89,6 +89,11 @@
             <div><dt>100+ reports</dt><dd>And analytics available to publishers</dd></div>
           </dl>
 
+          <figure class="shot shot-real">
+            <img src="images/think/01-dashboard.jpg" width="1134" height="666" alt="THINK dashboard. A maroon icon rail runs down the left, global search sits in the header, and an Order Details bar chart shows order volume for each month of the year.">
+            <figcaption>Dashboard. Real product screen with sample data.</figcaption>
+          </figure>
+
           <div class="case-body">
             <div class="case-facts">
               <h4>My role</h4>
@@ -100,15 +105,17 @@
             </div>
             <div class="case-story">
               <h4>The problem</h4>
-              <p>THINK had deep functionality built up over years of use, but it ran on the desktop. The goal was to bring that depth to the browser, support many clients from one platform, and reduce the cost and environmental footprint of running separate installations.</p>
+              <p>THINK had deep functionality built up over years of use, but it ran on the desktop. It held everything: institutional and individual customers, issue-based subscriptions, single copies, payments, deposits, renewals and label runs. That work was spread across many disconnected screens and dense forms.</p>
+              <p>Customer service agents jumped between screens to answer one question about a customer, and much of the setup still depended on developers. The goal was to bring the full depth of the product to the browser, make it faster to learn and use every day, support many clients from one platform, and reduce the cost and environmental footprint of separate installations.</p>
               <h4>The design challenge</h4>
               <p>Experienced users rely on THINK for detailed, high-volume work. The web version had to keep that power while being easier to learn, and one interface had to work for clients with different teams, data and permissions.</p>
               <h4>What I led</h4>
               <ul>
                 <li>UX strategy for moving the product from desktop screens to a web platform.</li>
-                <li>A unified information architecture across tenants, customers, subscriptions and billing.</li>
+                <li>A unified information architecture: legacy functions grouped into seven modules, with Customer Service as the hub.</li>
                 <li>Administration, subscription setup and analytics interfaces for data-dense work.</li>
-                <li>A shared component system, with prototypes and stakeholder workshops to agree on direction.</li>
+                <li>A shared set of page, table, form and status patterns built on Angular Material.</li>
+                <li>A working, clickable prototype handed to the development team, with stakeholder workshops to agree on direction.</li>
               </ul>
             </div>
           </div>
@@ -126,30 +133,125 @@
             </table>
           </div>
 
+          <h4 class="case-subhead">One structure for a large product</h4>
+          <p class="sub-intro">I grouped the legacy functions into seven modules on a fixed icon rail. Customer Service became the hub, because that is where agents spend most of their day. Every other module supports it.</p>
+          <ul class="modmap" aria-label="THINK365 information architecture: seven modules and their pages">
+            <li><h5>Dashboard</h5><ul><li>Order volume</li><li>Order types</li><li>Recent customers, orders and payments</li></ul></li>
+            <li class="hub"><h5>Customer Service <span>Hub</span></h5><ul><li>Customers</li><li>Orders</li><li>Payments</li><li>Payment accounts</li><li>History</li><li>Bulk renew</li><li>Service and complaints</li><li>Tax exemptions</li></ul></li>
+            <li><h5>Reports</h5><ul><li>Client reports</li><li>Export as file</li></ul></li>
+            <li><h5>Process</h5><ul><li>Label and backlabel runs</li><li>Job queue</li><li>Process setup</li></ul></li>
+            <li><h5>Inventory</h5><ul><li>Stock</li><li>Vendors</li><li>Adjustments</li><li>Locations</li></ul></li>
+            <li><h5>Setup</h5><ul><li>Order classes</li></ul></li>
+            <li><h5>Preferences</h5><ul><li>Customers</li><li>Payments</li><li>Regions and currency</li><li>Delivery</li><li>Tax</li><li>Labels</li><li>Import</li></ul></li>
+          </ul>
+          <dl class="gallery-stats">
+            <div><dt>7</dt><dd>modules redesigned</dd></div>
+            <div><dt>30+</dt><dd>screens and states</dd></div>
+            <div><dt>11</dt><dd>customer actions in one menu</dd></div>
+          </dl>
+
           <h4 class="case-subhead">Key design decisions</h4>
-          <div class="decision-grid">
-            <figure>
-              <img src="images/web/think365_dashboard.jpg" width="510" height="364" alt="THINK dashboard on a tablet with summary cards, a trend chart, a ring chart and recent transactions.">
-              <figcaption><strong>Start with what matters today.</strong> Key totals, trends and recent transactions share one dashboard.</figcaption>
-            </figure>
-            <figure>
-              <img src="images/web/think365_tenants.jpg" width="510" height="364" loading="lazy" alt="THINK tenant list with status labels, and a grid of permission checkboxes.">
-              <figcaption><strong>Manage many clients in one place.</strong> A tenant list with clear status, and a permission grid that shows access at a glance.</figcaption>
-            </figure>
-            <figure>
-              <img src="images/web/think365_customer.jpg" width="510" height="364" loading="lazy" alt="THINK customer profile form, and a cancellation screen with a confirmation dialog.">
-              <figcaption><strong>See the whole customer.</strong> A 360-degree view of each customer, with confirmation before a cancellation goes through.</figcaption>
-            </figure>
-            <figure>
-              <img src="images/web/think365_signin.jpg" width="510" height="364" loading="lazy" alt="THINK sign-in screen on a tablet and a verification form on a phone.">
-              <figcaption><strong>Design beyond the desktop.</strong> Responsive layouts bring the product to tablet and phone.</figcaption>
-            </figure>
-          </div>
+          <ol class="decisions">
+            <li>
+              <div class="dec-text"><p class="dec-n">Decision 1</p><h5>Customer-centered hub</h5><p>Click a customer to see their company, contact, last order, orders this year and primary address in a side panel, without leaving the list. One action menu then opens 11 related tasks, grouped by job: edit, orders and payments, accounts, complaints and history, notes and access. Each page it opens is already filtered to that customer.</p></div>
+              <figure class="dec-shot"><img src="images/think/06-customer-actions.jpg" width="1134" height="666" alt="Customer list with the action menu open. Edit sits at the top, then View Orders, View Payments, payment and deposit accounts in one column, and service complaints, history, notes and IP address in a second column." loading="lazy" decoding="async"></figure>
+            </li>
+            <li>
+              <div class="dec-text"><p class="dec-n">Decision 2</p><h5>Dense tables that stay readable</h5><p>Agents work with thousands of records. Every list uses the same table: a filter under each column header, a search box, show or hide columns, and color-coded status pills, so the state of an order is visible at a glance.</p><p class="pills" aria-label="Order status examples"><span style="background:#007405">Order placed</span><span style="background:#885903">Hold for payment</span><span style="background:#495057">Temporary suspend</span><span style="background:#8e1530">Cancelled</span></p></div>
+              <figure class="dec-shot"><img src="images/think/10-orders.jpg" width="1134" height="666" alt="Orders table with a search field under each column header, an Add/Remove Columns button, and status pills such as Hold For Payment, Order Placed, Temporary Suspend and Cancel - Customer Request." loading="lazy" decoding="async"></figure>
+            </li>
+            <li>
+              <div class="dec-text"><p class="dec-n">Decision 3</p><h5>Long forms in sections</h5><p>A customer record has dozens of fields. I split it into collapsible sections (Profile, Addresses, Additional information, Auxiliary) with Expand all. Save and Cancel stay at the top right with keyboard shortcuts, and fields show a check when they are valid.</p></div>
+              <figure class="dec-shot"><img src="images/think/07-edit-customer.jpg" width="1134" height="666" alt="Edit customer form. The name, category and status sit in the title, Save and Cancel at the top right, and the Customer Profile section is open with an Expand All button." loading="lazy" decoding="async"></figure>
+            </li>
+            <li>
+              <div class="dec-text"><p class="dec-n">Decision 4</p><h5>Batch work in one place</h5><p>Renewals are often done in bulk. Bulk Renew combines a filter builder with selectable rows, so agents can build a set of orders and act on all of them at once instead of opening each one.</p></div>
+              <figure class="dec-shot"><img src="images/think/12-bulk-renew.jpg" width="1134" height="666" alt="Bulk renew table with a checkbox on each order row, order and payment status pills, and Add Filter and Add Columns buttons." loading="lazy" decoding="async"></figure>
+            </li>
+            <li>
+              <div class="dec-text"><p class="dec-n">Decision 5</p><h5>Configuration without developers</h5><p>Order classes, delivery methods, tax, regions, currencies and labels moved into Setup and Preferences. Admins manage them through tabbed pages and an editable tree, instead of asking for a code change.</p></div>
+              <figure class="dec-shot"><img src="images/think/19-preferences-delivery.jpg" width="1134" height="666" alt="Preferences page with tabs for customers, order classes, payments, orders, regions and currency, delivery, tax and labels. The Delivery tab is open on Shipping Method, with an inline row for adding a new method." loading="lazy" decoding="async"></figure>
+            </li>
+          </ol>
+
+          <section class="gallery" aria-labelledby="think-gallery-title">
+            <h4 class="case-subhead" id="think-gallery-title">Screens from the working prototype</h4>
+            <p class="gallery-intro">19 screens from the prototype handed to development. Select any screen to see it full size.</p>
+            <div class="gallery-filters" role="group" aria-label="Show screens from">
+              <button type="button" data-filter="all" aria-pressed="true">All</button>
+              <button type="button" data-filter="t-dash" aria-pressed="false">Dashboard</button>
+              <button type="button" data-filter="t-cs" aria-pressed="false">Customer Service</button>
+              <button type="button" data-filter="t-ops" aria-pressed="false">Reports, process and inventory</button>
+              <button type="button" data-filter="t-setup" aria-pressed="false">Setup and preferences</button>
+            </div>
+            <div class="gallery-group" data-group="t-dash">
+              <h5>Dashboard</h5>
+              <p>Order volume, the mix of order types and the latest customers, orders and payments.</p>
+              <ul class="gallery-grid">
+                <li><button type="button" class="gallery-card" data-src="images/think/01-dashboard.jpg" data-w="1134" data-h="666"><img src="images/think/01-dashboard.jpg" width="1134" height="666" alt="" loading="lazy" decoding="async"><span class="gallery-title">Dashboard</span><span class="gallery-desc">Monthly order volume at a glance.</span><span class="sr-only"> (open larger)</span></button></li>
+                <li><button type="button" class="gallery-card" data-src="images/think/02-dashboard-order-types.jpg" data-w="1134" data-h="666"><img src="images/think/02-dashboard-order-types.jpg" width="1134" height="666" alt="" loading="lazy" decoding="async"><span class="gallery-title">Order types</span><span class="gallery-desc">The mix of subscription, single copy and product orders.</span><span class="sr-only"> (open larger)</span></button></li>
+                <li><button type="button" class="gallery-card" data-src="images/think/03-dashboard-tables.jpg" data-w="1134" data-h="666"><img src="images/think/03-dashboard-tables.jpg" width="1134" height="666" alt="" loading="lazy" decoding="async"><span class="gallery-title">Recent activity</span><span class="gallery-desc">The latest customers, orders and payments.</span><span class="sr-only"> (open larger)</span></button></li>
+              </ul>
+            </div>
+            <div class="gallery-group" data-group="t-cs">
+              <h5>Customer Service</h5>
+              <p>The hub where agents spend most of their day.</p>
+              <ul class="gallery-grid">
+                <li><button type="button" class="gallery-card" data-src="images/think/04-customers.jpg" data-w="1134" data-h="666"><img src="images/think/04-customers.jpg" width="1134" height="666" alt="" loading="lazy" decoding="async"><span class="gallery-title">Customers</span><span class="gallery-desc">A searchable list with a filter on every column.</span><span class="sr-only"> (open larger)</span></button></li>
+                <li><button type="button" class="gallery-card" data-src="images/think/05-customer-panel.jpg" data-w="1134" data-h="666"><img src="images/think/05-customer-panel.jpg" width="1134" height="666" alt="" loading="lazy" decoding="async"><span class="gallery-title">Customer preview</span><span class="gallery-desc">Key details in a side panel, without leaving the list.</span><span class="sr-only"> (open larger)</span></button></li>
+                <li><button type="button" class="gallery-card" data-src="images/think/06-customer-actions.jpg" data-w="1134" data-h="666"><img src="images/think/06-customer-actions.jpg" width="1134" height="666" alt="" loading="lazy" decoding="async"><span class="gallery-title">Customer actions</span><span class="gallery-desc">Eleven related tasks, grouped in one menu.</span><span class="sr-only"> (open larger)</span></button></li>
+                <li><button type="button" class="gallery-card" data-src="images/think/07-edit-customer.jpg" data-w="1134" data-h="666"><img src="images/think/07-edit-customer.jpg" width="1134" height="666" alt="" loading="lazy" decoding="async"><span class="gallery-title">Edit customer</span><span class="gallery-desc">The profile section of a long record.</span><span class="sr-only"> (open larger)</span></button></li>
+                <li><button type="button" class="gallery-card" data-src="images/think/08-addresses.jpg" data-w="1134" data-h="666"><img src="images/think/08-addresses.jpg" width="1134" height="666" alt="" loading="lazy" decoding="async"><span class="gallery-title">Addresses</span><span class="gallery-desc">Primary and secondary addresses in one table.</span><span class="sr-only"> (open larger)</span></button></li>
+                <li><button type="button" class="gallery-card" data-src="images/think/09-additional-info.jpg" data-w="1134" data-h="666"><img src="images/think/09-additional-info.jpg" width="1134" height="666" alt="" loading="lazy" decoding="async"><span class="gallery-title">Additional information</span><span class="gallery-desc">Credit, tax and VAT settings.</span><span class="sr-only"> (open larger)</span></button></li>
+                <li><button type="button" class="gallery-card" data-src="images/think/10-orders.jpg" data-w="1134" data-h="666"><img src="images/think/10-orders.jpg" width="1134" height="666" alt="" loading="lazy" decoding="async"><span class="gallery-title">Orders</span><span class="gallery-desc">Status pills and column filters.</span><span class="sr-only"> (open larger)</span></button></li>
+                <li><button type="button" class="gallery-card" data-src="images/think/11-payments.jpg" data-w="1134" data-h="666"><img src="images/think/11-payments.jpg" width="1134" height="666" alt="" loading="lazy" decoding="async"><span class="gallery-title">Payments</span><span class="gallery-desc">Payments, refunds and cancellations, with signed amounts.</span><span class="sr-only"> (open larger)</span></button></li>
+                <li><button type="button" class="gallery-card" data-src="images/think/12-bulk-renew.jpg" data-w="1134" data-h="666"><img src="images/think/12-bulk-renew.jpg" width="1134" height="666" alt="" loading="lazy" decoding="async"><span class="gallery-title">Bulk renew</span><span class="gallery-desc">A filter builder and multi-select for batch renewals.</span><span class="sr-only"> (open larger)</span></button></li>
+                <li><button type="button" class="gallery-card" data-src="images/think/13-service-complaint.jpg" data-w="1134" data-h="666"><img src="images/think/13-service-complaint.jpg" width="1134" height="666" alt="" loading="lazy" decoding="async"><span class="gallery-title">Service and complaints</span><span class="gallery-desc">A sortable, filterable complaint log.</span><span class="sr-only"> (open larger)</span></button></li>
+              </ul>
+            </div>
+            <div class="gallery-group" data-group="t-ops">
+              <h5>Reports, process and inventory</h5>
+              <p>Reporting, label runs, scheduled jobs and stock.</p>
+              <ul class="gallery-grid">
+                <li><button type="button" class="gallery-card" data-src="images/think/14-reports.jpg" data-w="1134" data-h="666"><img src="images/think/14-reports.jpg" width="1134" height="666" alt="" loading="lazy" decoding="async"><span class="gallery-title">Reports</span><span class="gallery-desc">A report builder with export.</span><span class="sr-only"> (open larger)</span></button></li>
+                <li><button type="button" class="gallery-card" data-src="images/think/15-process.jpg" data-w="1134" data-h="666"><img src="images/think/15-process.jpg" width="1134" height="666" alt="" loading="lazy" decoding="async"><span class="gallery-title">Process</span><span class="gallery-desc">Label and backlabel processes.</span><span class="sr-only"> (open larger)</span></button></li>
+                <li><button type="button" class="gallery-card" data-src="images/think/16-job-queue.jpg" data-w="1134" data-h="666"><img src="images/think/16-job-queue.jpg" width="1134" height="666" alt="" loading="lazy" decoding="async"><span class="gallery-title">Job queue</span><span class="gallery-desc">Scheduled jobs and their status.</span><span class="sr-only"> (open larger)</span></button></li>
+                <li><button type="button" class="gallery-card" data-src="images/think/17-inventory.jpg" data-w="1134" data-h="666"><img src="images/think/17-inventory.jpg" width="1134" height="666" alt="" loading="lazy" decoding="async"><span class="gallery-title">Inventory</span><span class="gallery-desc">Stock, with vendors, adjustments and locations.</span><span class="sr-only"> (open larger)</span></button></li>
+              </ul>
+            </div>
+            <div class="gallery-group" data-group="t-setup">
+              <h5>Setup and preferences</h5>
+              <p>Configuration that admins manage without a code change.</p>
+              <ul class="gallery-grid">
+                <li><button type="button" class="gallery-card" data-src="images/think/18-order-classes.jpg" data-w="1134" data-h="666"><img src="images/think/18-order-classes.jpg" width="1134" height="666" alt="" loading="lazy" decoding="async"><span class="gallery-title">Order classes</span><span class="gallery-desc">An editable tree of order classes.</span><span class="sr-only"> (open larger)</span></button></li>
+                <li><button type="button" class="gallery-card" data-src="images/think/19-preferences-delivery.jpg" data-w="1134" data-h="666"><img src="images/think/19-preferences-delivery.jpg" width="1134" height="666" alt="" loading="lazy" decoding="async"><span class="gallery-title">Preferences</span><span class="gallery-desc">Delivery settings inside tabbed preferences.</span><span class="sr-only"> (open larger)</span></button></li>
+              </ul>
+            </div>
+            <p class="gallery-note">Customer names, emails, addresses and client names in these screens are sample data.</p>
+          </section>
+
+          <h4 class="case-subhead">From prototype to handoff</h4>
+          <p class="sub-intro">Instead of static mockups, I gave developers a working prototype that showed real navigation, states and data density, so they could see how each screen behaved instead of guessing.</p>
+          <ol class="steps">
+            <li><h5>Map the legacy system</h5><p>Listed every function and data entity in the desktop tool and grouped them by the job people were doing.</p></li>
+            <li><h5>Design the structure</h5><p>Set up the seven-module structure, the customer-centered hub and a page pattern repeated across modules.</p></li>
+            <li><h5>Build the patterns</h5><p>Created a shared set of tables, filters, status pills, collapsible forms and action menus on Angular Material.</p></li>
+            <li><h5>Prototype and hand off</h5><p>Built the clickable prototype with realistic data and walked developers through flows and edge cases.</p></li>
+          </ol>
 
           <div class="case-outcome">
             <h4>Outcome</h4>
+            <p>THINK365 gives publishers one web workspace for the whole subscription lifecycle, from creating a customer to renewing orders and printing labels. Agents can answer most customer questions from one list and its action menu, and developers built from a working prototype and one pattern set, which kept many modules looking and behaving as one product.</p>
             <p>HighWire launched THINK365 in November 2023, highlighting faster integrations, less upgrade downtime, quicker order entry and better order accuracy. After an early preview, the American Society for Microbiology publicly welcomed the new web interface. The May 2025 user group included a session on moving from THINK to THINK365.</p>
             <p class="case-sources">Sources: <a href="https://www.prweb.com/releases/highwire-press-launches-think365-a-new-web-based-saas-solution-301977197.html" target="_blank" rel="noopener">launch announcement<span class="sr-only"> (opens in a new tab)</span></a>, <a href="https://www.highwirepress.com/solutions/think365/" target="_blank" rel="noopener">THINK365 product page<span class="sr-only"> (opens in a new tab)</span></a>, <a href="https://www.highwirepress.com/events/10526-think365-user-group-meeting-2025/" target="_blank" rel="noopener">2025 user group<span class="sr-only"> (opens in a new tab)</span></a>. Product figures are HighWire&rsquo;s.</p>
+            <h4>What I&rsquo;d improve next</h4>
+            <p>A WCAG 2.2 review after handoff showed where the next iteration should focus:</p>
+            <ul>
+              <li>Keyboard access to the sidebar flyout menus, and Escape to close dialogs.</li>
+              <li>Stronger contrast for chart labels, placeholders and input borders.</li>
+              <li>Accessible names for dropdowns, icon buttons and row checkboxes, so screen readers announce them.</li>
+              <li>Unique page titles, and result counts announced when tables are filtered.</li>
+            </ul>
           </div>
         </article>
         <article class="case" aria-labelledby="case-mps">
@@ -422,17 +524,6 @@
             <p class="gallery-note">Screens show sample or test data. Colleague names and email addresses are blurred.</p>
           </section>
 
-          <dialog class="lightbox" id="alnLightbox" aria-labelledby="lbTitle">
-            <div class="lb-bar">
-              <p class="lb-count" id="lbCount"></p>
-              <button type="button" class="lb-btn" data-lb="prev" aria-label="Previous screen">&larr;</button>
-              <button type="button" class="lb-btn" data-lb="next" aria-label="Next screen">&rarr;</button>
-              <button type="button" class="lb-btn" data-lb="close" aria-label="Close">&times;</button>
-            </div>
-            <img id="lbImg" src="images/aln/dashboard-v2.jpg" alt="">
-            <div class="lb-cap"><h5 id="lbTitle"></h5><p id="lbDesc"></p></div>
-          </dialog>
-
           <div class="case-outcome">
             <h4>Outcome</h4>
             <p>American LegalNet launched ALN Cloud on March 18, 2021 as a single cloud and mobile platform for its product suite, shortly before I left. Aderant acquired ALN in January 2022, and in October 2022 launched Milana, a cloud docketing product that combines ALN eDockets with CompuLaw court rules.</p>
@@ -653,6 +744,16 @@
         </ul>
       </div>
     </section>
+    <dialog class="lightbox" id="lightbox" aria-labelledby="lbTitle">
+      <div class="lb-bar">
+        <p class="lb-count" id="lbCount"></p>
+        <button type="button" class="lb-btn" data-lb="prev" aria-label="Previous screen">&larr;</button>
+        <button type="button" class="lb-btn" data-lb="next" aria-label="Next screen">&rarr;</button>
+        <button type="button" class="lb-btn" data-lb="close" aria-label="Close">&times;</button>
+      </div>
+      <img id="lbImg" src="data:," width="1" height="1" alt="">
+      <div class="lb-cap"><h5 id="lbTitle"></h5><p id="lbDesc"></p></div>
+    </dialog>
   </main>
 
   <footer class="site-footer">
@@ -684,19 +785,11 @@
   </script>
   <script>
     (function () {
-      var gal = document.querySelector('.gallery');
-      var dlg = document.getElementById('alnLightbox');
-      if (!gal || !dlg || typeof dlg.showModal !== 'function') return;
+      var dlg = document.getElementById('lightbox');
+      if (!dlg || typeof dlg.showModal !== 'function') return;
       var img = document.getElementById('lbImg'), t = document.getElementById('lbTitle'),
           ds = document.getElementById('lbDesc'), ct = document.getElementById('lbCount');
       var list = [], idx = 0, last = null;
-      gal.querySelectorAll('.gallery-filters button').forEach(function (b) {
-        b.addEventListener('click', function () {
-          var f = b.dataset.filter;
-          gal.querySelectorAll('.gallery-filters button').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
-          gal.querySelectorAll('.gallery-group').forEach(function (g) { g.hidden = f !== 'all' && g.dataset.group !== f; });
-        });
-      });
       function show(i) {
         idx = (i + list.length) % list.length;
         var c = list[idx];
@@ -706,11 +799,20 @@
         img.alt = t.textContent;
         ct.textContent = (idx + 1) + ' of ' + list.length;
       }
-      gal.addEventListener('click', function (e) {
-        var c = e.target.closest('.gallery-card');
-        if (!c) return;
-        list = Array.prototype.filter.call(gal.querySelectorAll('.gallery-card'), function (x) { return !x.closest('[hidden]'); });
-        last = c; show(list.indexOf(c)); dlg.showModal();
+      document.querySelectorAll('.gallery').forEach(function (gal) {
+        gal.querySelectorAll('.gallery-filters button').forEach(function (b) {
+          b.addEventListener('click', function () {
+            var f = b.dataset.filter;
+            gal.querySelectorAll('.gallery-filters button').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+            gal.querySelectorAll('.gallery-group').forEach(function (g) { g.hidden = f !== 'all' && g.dataset.group !== f; });
+          });
+        });
+        gal.addEventListener('click', function (e) {
+          var c = e.target.closest('.gallery-card');
+          if (!c) return;
+          list = Array.prototype.filter.call(gal.querySelectorAll('.gallery-card'), function (x) { return !x.closest('[hidden]'); });
+          last = c; show(list.indexOf(c)); dlg.showModal();
+        });
       });
       dlg.addEventListener('click', function (e) {
         var a = e.target.closest('[data-lb]');
