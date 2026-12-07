@@ -410,13 +410,31 @@ main:focus { outline: none; }
 
 /* THINK365 case study */
 .sub-intro { max-width: 68ch; }
-.modmap { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 1px; margin-top: 20px; padding: 0; background: var(--line); border: 1px solid var(--line); }
-.modmap > li { padding: 16px 16px 18px; background: var(--surface); }
-.modmap > li.hub { background: var(--tint); }
-.modmap h5 { margin: 0 0 8px; font: 700 1rem/1.3 var(--display); color: var(--accent); }
-.modmap h5 span { margin-left: 4px; padding: 1px 6px; font: 600 0.75rem var(--body); color: #fff; background: var(--accent); vertical-align: 2px; }
-.modmap ul { list-style: none; margin: 0; padding: 0; font-size: 0.9375rem; color: var(--muted); }
-.modmap ul li { padding: 3px 0; border-bottom: 1px dashed var(--line); }
+/* Module map: hub card on the left, six supporting modules in a 3 x 2 grid */
+.modmap { list-style: none; display: grid; grid-template-columns: minmax(0, 1.25fr) repeat(3, minmax(0, 1fr)); gap: 12px; margin: 20px 0 0; padding: 0; }
+.modmap > li { display: flex; flex-direction: column; padding: 18px 18px 20px; background: var(--surface); border: 1px solid var(--line); border-top: 3px solid #9fb6c3; border-radius: 4px; }
+.modmap > li.hub { grid-row: span 2; padding: 24px; background: var(--tint); border-color: #b5ccd7; border-top-color: var(--accent); }
+.mod-kicker { margin: 0 0 4px; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+.hub .mod-kicker { color: var(--accent); }
+.modmap h5 { margin: 0 0 12px; font: 700 1.0625rem/1.3 var(--display); color: var(--ink); }
+.hub h5 { margin-bottom: 8px; font-size: 1.5rem; color: var(--accent-dark, var(--accent)); }
+.mod-role { margin: 0 0 18px; color: var(--ink); }
+.modmap ul { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; }
+.modmap ul li { padding: 3px 10px; font-size: 0.875rem; line-height: 1.4; color: var(--ink); background: var(--tint); border-radius: 12px; }
+.hub ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.hub ul li { padding: 8px 12px; font-weight: 600; background: var(--surface); border: 1px solid #c9dae2; border-radius: 4px; }
+@media (max-width: 960px) {
+  .modmap { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .modmap > li.hub { grid-column: 1 / -1; grid-row: auto; }
+  .hub ul { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .modmap { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hub ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 420px) {
+  .modmap { grid-template-columns: minmax(0, 1fr); }
+}
 .decisions { list-style: none; margin: 0; padding: 0; }
 .decisions > li { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.3fr); gap: 40px; align-items: center; padding: 32px 0; border-top: 1px solid var(--line); }
 .decisions > li:nth-child(even) .dec-text { order: 2; }
