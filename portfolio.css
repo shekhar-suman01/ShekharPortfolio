@@ -454,3 +454,17 @@ main:focus { outline: none; }
   .decisions > li:nth-child(even) .dec-text { order: 0; }
 }
 .gallery-intro + .gallery-filters { margin-top: 16px; }
+
+/* Business impact scorecards */
+.impact { margin: 40px 0 32px; }
+.impact h4 { margin: 0 0 6px; font: 700 1.375rem/1.25 var(--display); color: var(--ink); }
+.impact-note { max-width: 68ch; margin: 0 0 18px; color: var(--muted); }
+.impact-grid { list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 0; padding: 0; }
+.impact-grid > li { display: flex; flex-direction: column; padding: 18px 18px 16px; background: var(--surface); border: 1px solid var(--line); border-top: 3px solid var(--accent); border-radius: 4px; }
+.impact-k { margin: 0 0 6px; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); }
+.impact-grid h5 { margin: 0 0 10px; font: 700 1.0625rem/1.3 var(--display); color: var(--ink); }
+.impact-grid p:not([class]) { margin: 0 0 14px; font-size: 0.9375rem; color: var(--muted); }
+.impact-src { align-self: flex-start; margin: auto 0 0; padding: 2px 10px; font-size: 0.8125rem; font-weight: 600; color: #4d5f6c; background: var(--tint); border-radius: 999px; }
+.impact-src.is-public { color: #155e3a; background: #e3f3ea; }
+@media (max-width: 1000px) { .impact-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .impact-grid { grid-template-columns: minmax(0, 1fr); } }
