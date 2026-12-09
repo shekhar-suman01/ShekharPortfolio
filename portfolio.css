@@ -468,3 +468,15 @@ main:focus { outline: none; }
 .impact-src.is-public { color: #155e3a; background: #e3f3ea; }
 @media (max-width: 1000px) { .impact-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 560px) { .impact-grid { grid-template-columns: minmax(0, 1fr); } }
+
+/* THINK365 product scope */
+.scope-stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin: 10px 0 16px; }
+.scope-stats div { padding: 12px 14px; background: var(--tint); border-left: 3px solid var(--accent); }
+.scope-stats dt { font: 700 1.5rem/1.1 var(--display); color: var(--accent); }
+.scope-stats dd { margin: 4px 0 0; font-size: 0.875rem; color: var(--ink); }
+.scope-list { margin: 0; }
+.scope-list div { padding: 8px 0; border-top: 1px solid var(--line); }
+.scope-list div:last-child { border-bottom: 1px solid var(--line); }
+.scope-list dt { font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--accent); }
+.scope-list dd { margin: 2px 0 0; font-size: 0.9375rem; color: var(--ink); }
+.case .scope-src { margin-top: 10px; font-size: 0.8125rem; color: var(--muted); }
