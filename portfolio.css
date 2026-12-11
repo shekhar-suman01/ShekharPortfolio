@@ -488,7 +488,7 @@ main:focus { outline: none; }
 .case-jump a:hover { border-color: var(--accent); color: var(--accent); }
 .case-jump a[aria-current="true"] { color: #fff; background: var(--accent); border-color: var(--accent); }
 .case-jump a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
-#work .case { scroll-margin-top: 136px; }
+#work .case { scroll-margin-top: 64px; }
 
 /* Collapsed galleries: one preview row, then a button to show the rest */
 .gallery.is-collapsed .gallery-filters,
@@ -553,3 +553,14 @@ main:focus { outline: none; }
   .iter-row { grid-template-columns: minmax(0, 1fr); }
   .a11y-mark { width: 20px; height: 20px; font-size: 0.6875rem; border-width: 1px; }
 }
+
+/* Next case study link at the end of each case */
+.case-next { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--line); text-align: right; }
+.case-next a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font: 700 1.0625rem var(--display); color: var(--accent); text-decoration: none; }
+.case-next a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.case-next a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+/* Product scope tiles: match the case study stat bar */
+.scope-stats div { padding: 14px 14px 12px; background: var(--ink); border-left: 0; border-top: 3px solid #7cc4dc; }
+.scope-stats dt { font-size: 1.625rem; color: #fff; }
+.scope-stats dd { color: #d5e2ea; }
