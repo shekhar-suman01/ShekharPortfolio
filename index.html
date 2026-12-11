@@ -48,7 +48,7 @@
           </div>
           <ul class="profile-meta">
             <li><span>Based in</span>Noida, India</li>
-            <li><span>Email</span><a href="mailto:shekhar.suman01@gmail.com">shekhar.suman01<wbr>@gmail.com</a></li>
+            <li><span>Email</span><a href="mailto:shekhar.suman01@gmail.com">shekhar.suman01@gmail.com</a></li>
             <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/shekhar-suman-82169914/" target="_blank" rel="noopener">View profile<span class="sr-only"> (opens in a new tab)</span></a></li>
           </ul>
         </aside>
@@ -75,8 +75,14 @@
       <div class="wrap">
         <h2 id="work-title">Case studies</h2>
         <p class="section-intro">Four projects covering cloud transformation, design systems, legal workflows and banking.</p>
+        <nav class="case-jump" aria-label="Jump to a case study">
+          <a href="#think365">THINK365</a>
+          <a href="#design-system">Design system</a>
+          <a href="#aln-cloud">ALN Cloud</a>
+          <a href="#oracle-flexcube">Oracle FLEXCUBE</a>
+        </nav>
 
-        <article class="case case-lead" aria-labelledby="case-think">
+        <article class="case case-lead" id="think365" aria-labelledby="case-think">
           <header class="case-head">
             <p class="case-org">Featured project. MPS Limited (HighWire), 2021&ndash;present</p>
             <h3 id="case-think">THINK365: taking an order management system from desktop to cloud</h3>
@@ -84,9 +90,9 @@
           </header>
 
           <dl class="case-highlights">
-            <div><dt>Desktop to SaaS</dt><dd>Launched publicly in November 2023</dd></div>
-            <div><dt>30+ publishers</dt><dd>Use the platform, as reported by HighWire</dd></div>
-            <div><dt>100+ reports</dt><dd>And analytics available to publishers</dd></div>
+            <div><dt>7 modules, 1 hub</dt><dd>Legacy desktop functions regrouped on one icon rail, with Customer Service at the center</dd></div>
+            <div><dt>11 actions, 1 menu</dt><dd>Every customer task opens from one menu, already filtered to that customer</dd></div>
+            <div><dt>WCAG 2.2 AA</dt><dd>Audited after handoff, issues fixed with developers, VPAT written</dd></div>
           </dl>
 
           <figure class="shot shot-real">
@@ -98,12 +104,16 @@
             <div class="case-facts">
               <h4>My role</h4>
               <p>Team Lead, UX/UI. Led UX strategy, information architecture, the design system and the design team.</p>
+              <h4>Team</h4>
+              <p>2&ndash;3 designers, with a weekly critique and a design and accessibility review before each sprint handoff.</p>
               <h4>Who uses it</h4>
               <p>Teams handling orders, customers, renewals, payments and reporting. Clients include News Corp, Wiley, BMJ and University of California Press.</p>
               <h4>Product scope</h4>
               <dl class="scope-stats">
                 <div><dt>8M+</dt><dd>customers managed</dd></div>
                 <div><dt>2B+</dt><dd>orders a year</dd></div>
+                <div><dt>30+</dt><dd>publishers</dd></div>
+                <div><dt>100+</dt><dd>reports and analytics</dd></div>
               </dl>
               <dl class="scope-list">
                 <div><dt>Orders</dt><dd>Individual, institutional and agency. Single or bulk, for print and digital content.</dd></div>
@@ -160,9 +170,8 @@
             <li><p class="mod-kicker">7 pages</p><h5>Preferences</h5><ul><li>Customers</li><li>Payments</li><li>Regions and currency</li><li>Delivery</li><li>Tax</li><li>Labels</li><li>Import</li></ul></li>
           </ul>
           <dl class="gallery-stats">
-            <div><dt>7</dt><dd>modules redesigned</dd></div>
-            <div><dt>30+</dt><dd>screens and states</dd></div>
-            <div><dt>11</dt><dd>customer actions in one menu</dd></div>
+            <div><dt>28</dt><dd>pages organized into 7 modules</dd></div>
+            <div><dt>30+</dt><dd>screens and states designed</dd></div>
           </dl>
 
           <h4 class="case-subhead">Key design decisions</h4>
@@ -188,6 +197,13 @@
               <figure class="dec-shot"><img src="images/think/19-preferences-delivery.jpg" width="1134" height="666" alt="Preferences page with tabs for customers, order classes, payments, orders, regions and currency, delivery, tax and labels. The Delivery tab is open on Shipping Method, with an inline row for adding a new method." loading="lazy" decoding="async"></figure>
             </li>
           </ol>
+
+<h4 class="case-subhead">Trade-offs I made</h4>
+          <ul class="tradeoffs">
+            <li><p class="to-k">Working prototype vs static mockups</p><p><strong>Chose:</strong> a clickable prototype with realistic data.</p><p><strong>Cost:</strong> more design effort up front.</p><p><strong>Why:</strong> developers could see real navigation, states and data density instead of guessing how each screen behaved.</p></li>
+            <li><p class="to-k">Density vs ease of learning</p><p><strong>Chose:</strong> keep the dense tables experts rely on.</p><p><strong>Cost:</strong> a busier screen for new agents.</p><p><strong>Why:</strong> a filter under every column, show or hide columns and labelled status pills make the density easier to learn, without slowing experts down.</p></li>
+            <li><p class="to-k">One long form vs sections</p><p><strong>Chose:</strong> collapsible sections for the customer record.</p><p><strong>Cost:</strong> some fields are one click away.</p><p><strong>Why:</strong> dozens of fields became scannable. Expand all brings the whole record back for agents who want it, and Save stays in a fixed place.</p></li>
+          </ul>
 
           <section class="gallery" aria-labelledby="think-gallery-title">
             <h4 class="case-subhead" id="think-gallery-title">Screens from the working prototype</h4>
@@ -280,20 +296,29 @@
             </ul>
           </div>
         </article>
-        <article class="case" aria-labelledby="case-mps">
+        <article class="case" id="design-system" aria-labelledby="case-mps">
           <header class="case-head">
             <p class="case-org">MPS Limited, 2021&ndash;present</p>
             <h3 id="case-mps">Building one accessible design system across product teams</h3>
-            <p class="case-summary">A shared design system with WCAG 2.1 AA built into its components and its review process.</p>
+            <p class="case-summary">A shared design system now used across 4+ products, with WCAG 2.1 and 2.2 AA built into its components and its review process. I lead the small team that runs it.</p>
           </header>
+
+          <dl class="case-highlights">
+            <div><dt>4+ products</dt><dd>Built on one shared component library, including THINK365 and AORN eGuidelines+</dd></div>
+            <div><dt>40+ components</dt><dd>Each one passes an accessibility review before engineering builds it</dd></div>
+            <div><dt>WCAG 2.2 AA</dt><dd>Audits for every product, with a VPAT report written for each</dd></div>
+          </dl>
+
           <div class="case-body">
             <div class="case-facts">
               <h4>My role</h4>
               <p>Team Lead, UX/UI. UX strategy, design system governance, team mentoring and accessibility.</p>
+              <h4>Team</h4>
+              <p>2&ndash;3 designers. I hire, plan resources and sprints, and still design hands-on.</p>
               <h4>Result</h4>
-              <p class="result"><strong>WCAG 2.1 AA</strong> set as the standard for deliverables</p>
+              <p class="result"><strong>WCAG 2.1 and 2.2 AA</strong> set as the standard for deliverables</p>
               <p class="result"><strong>VPAT reports</strong> written for each product</p>
-              <p class="result"><strong>Less friction</strong> between design and development</p>
+              <p class="result"><strong>One review gate</strong> for every new component</p>
             </div>
             <div class="case-story">
               <h4>The problem</h4>
@@ -309,9 +334,70 @@
               </ul>
             </div>
           </div>
+
+          <h4 class="case-subhead">Inside the system: built once, used everywhere</h4>
+          <p class="sub-intro">Six of the 40+ components, as they ship in THINK365. The same parts, tokens and keyboard behavior carry across the other products. Screens use sample data.</p>
+          <div class="ds-comps">
+              <figure class="ds-comp"><img src="images/ds/ds-table.jpg" width="970" height="330" alt="Orders table with a search field under each column header, rows of orders, color-coded status pills and an actions button on each row." loading="lazy" decoding="async"><figcaption><strong>Data table.</strong> A filter under every column header, show or hide columns, and status pills. Every list in the product uses it.</figcaption></figure>
+              <figure class="ds-comp"><img src="images/ds/ds-action-menu.jpg" width="420" height="280" alt="Open action menu with Edit at the top, then orders, payments and accounts in one column, and complaints, history, notes and IP address in a second column." loading="lazy" decoding="async"><figcaption><strong>Action menu.</strong> One button opens related tasks grouped by job. Each item has an underlined access key.</figcaption></figure>
+              <figure class="ds-comp"><img src="images/ds/ds-side-panel.jpg" width="355" height="476" alt="Side panel showing a customer name and status, company, email, last order date, orders this year and the primary address." loading="lazy" decoding="async"><figcaption><strong>Preview panel.</strong> Key details of the selected row, without leaving the list.</figcaption></figure>
+              <figure class="ds-comp"><img src="images/ds/ds-filter-builder.jpg" width="985" height="270" alt="Table with a checkbox on each row, Add Filter and Add Columns buttons, and order and payment status pills." loading="lazy" decoding="async"><figcaption><strong>Filter builder with row selection.</strong> Build a set of records, then act on all of them at once.</figcaption></figure>
+              <figure class="ds-comp"><img src="images/ds/ds-form-section.jpg" width="1015" height="225" alt="Customer Profile form section with an Expand All button, a validated Category field with a check mark, and name fields." loading="lazy" decoding="async"><figcaption><strong>Collapsible form section.</strong> Long records split into sections with Expand all. Valid fields show a check.</figcaption></figure>
+              <figure class="ds-comp"><img src="images/ds/ds-page-header.jpg" width="1045" height="104" alt="Page header with a breadcrumb, the customer name and ID with Individual and Inactive pills, and Save and Cancel buttons on the right." loading="lazy" decoding="async"><figcaption><strong>Page header.</strong> Breadcrumb, record title with status pills, and Save and Cancel with keyboard shortcuts in a fixed place.</figcaption></figure>
+          </div>
+
+          <div class="ds-pair">
+            <section class="ds-tokens" aria-labelledby="ds-tokens-title">
+              <h4 class="case-subhead" id="ds-tokens-title">Status tokens, checked for contrast</h4>
+              <p>Every status color carries white text. Each one is measured against the WCAG AA minimum of 4.5:1 for normal text.</p>
+              <div class="table-scroll" role="region" aria-labelledby="ds-tokens-title" tabindex="0">
+                <table class="token-table">
+                  <thead><tr><th scope="col">Status</th><th scope="col">Color</th><th scope="col">Contrast with white</th><th scope="col">WCAG AA</th></tr></thead>
+                  <tbody>
+                    <tr><th scope="row"><span class="tok" style="background:#007405">Order placed</span></th><td><code>#007405</code></td><td>6.0 : 1</td><td>Pass</td></tr>
+                    <tr><th scope="row"><span class="tok" style="background:#885903">Hold for payment</span></th><td><code>#885903</code></td><td>6.0 : 1</td><td>Pass</td></tr>
+                    <tr><th scope="row"><span class="tok" style="background:#495057">Temporary suspend</span></th><td><code>#495057</code></td><td>8.2 : 1</td><td>Pass</td></tr>
+                    <tr><th scope="row"><span class="tok" style="background:#8e1530">Cancelled</span></th><td><code>#8e1530</code></td><td>9.1 : 1</td><td>Pass</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <p class="ds-note">Status is never shown by color alone: every pill also carries its label.</p>
+            </section>
+
+            <section class="ds-gov" aria-labelledby="ds-gov-title">
+              <h4 class="case-subhead" id="ds-gov-title">Team &amp; governance</h4>
+              <ul class="gov-list">
+                <li><strong>Weekly critique.</strong> Designers present work in progress every week, so problems surface before they reach a sprint.</li>
+                <li><strong>Review gate each sprint.</strong> Screens pass a design and accessibility review before handoff. New components also pass the component gate before engineering builds them.</li>
+                <li><strong>Engineering in the loop.</strong> Workshops with engineering and product leads document reusable code libraries, so design and code stay in step.</li>
+                <li><strong>Mentoring.</strong> I coach designers on tokens, accessibility and working within sprints, and I hire and plan the team&rsquo;s resources.</li>
+              </ul>
+            </section>
+          </div>
+
+          <h4 class="case-subhead">Accessibility annotation: the customer list</h4>
+          <p class="sub-intro">The spec handed to developers with each screen: focus order, accessible names and keyboard behavior. This one covers the issues found in the THINK365 WCAG 2.2 audit.</p>
+          <div class="a11y-spec">
+            <figure class="a11y-shot">
+              <div class="a11y-frame">
+                <img src="images/think/06-customer-actions.jpg" width="1134" height="666" alt="THINK365 customer list with the action menu open, with numbered markers 1 to 8 showing the keyboard focus order." loading="lazy" decoding="async">
+                <span class="a11y-mark" style="left:91.7%;top:21.2%" aria-hidden="true">1</span><span class="a11y-mark" style="left:10.1%;top:31.5%" aria-hidden="true">2</span><span class="a11y-mark" style="left:10.9%;top:45.8%" aria-hidden="true">3</span><span class="a11y-mark" style="left:35.5%;top:45.8%" aria-hidden="true">4</span><span class="a11y-mark" style="left:52.9%;top:45.8%" aria-hidden="true">5</span><span class="a11y-mark" style="left:70.7%;top:45.8%" aria-hidden="true">6</span><span class="a11y-mark" style="left:89.8%;top:53.6%" aria-hidden="true">7</span><span class="a11y-mark" style="left:57.8%;top:59.5%" aria-hidden="true">8</span>
+              </div>
+            </figure>
+            <ol class="a11y-legend">
+              <li><strong>Add button.</strong> Accessible name &ldquo;Add customer&rdquo;.</li>
+              <li><strong>Search field.</strong> Visible label &ldquo;Search customers&rdquo;.</li>
+              <li><strong>Category filter.</strong> Named &ldquo;Filter by category&rdquo;. The result count is announced after filtering.</li>
+              <li><strong>Name filter.</strong> Named &ldquo;Filter by name&rdquo;.</li>
+              <li><strong>Company filter.</strong> Named &ldquo;Filter by company&rdquo;.</li>
+              <li><strong>Email filter.</strong> Named &ldquo;Filter by email&rdquo;.</li>
+              <li><strong>Row actions button.</strong> Icon-only, so it is named &ldquo;Actions for Rahul Verma&rdquo; and reports whether its menu is open.</li>
+              <li><strong>Action menu.</strong> Focus moves to the first item. Arrow keys move between the 11 items, and Escape closes the menu and returns focus to the button.</li>
+            </ol>
+          </div>
         </article>
 
-        <article class="case" aria-labelledby="case-aln">
+        <article class="case" id="aln-cloud" aria-labelledby="case-aln">
           <header class="case-head">
             <p class="case-org">American LegalNet, 2019&ndash;2021</p>
             <h3 id="case-aln">ALN Cloud: bringing separate litigation tools into one platform</h3>
@@ -479,6 +565,20 @@
             </table>
           </div>
 
+<h4 class="case-subhead">What changed along the way</h4>
+          <div class="iter">
+            <div class="iter-row">
+              <figure><img src="images/aln/dashboard-v1.jpg" width="1600" height="900" alt="First iteration of the ALN dashboard: flat KPI tiles for new requests, aging items and activated events, each with its own refresh." loading="lazy" decoding="async"><figcaption><span class="iter-tag">Rejected</span> First iteration: flat KPI tiles.</figcaption></figure>
+              <figure><img src="images/aln/dashboard-v2.jpg" width="1600" height="900" alt="Final ALN dashboard: the same KPIs as bold gradient cards, with a calendar and recent cases on the right." loading="lazy" decoding="async"><figcaption><span class="iter-tag is-final">Shipped</span> Final direction: the same KPIs as bold cards.</figcaption></figure>
+            </div>
+            <p class="iter-text"><strong>Dashboard hierarchy.</strong> The first iteration showed every KPI as an equal, quiet tile. Docketing teams start the day asking what needs attention, so the final direction kept the same KPIs but gave them stronger hierarchy for quicker scanning. The data didn&rsquo;t change; the emphasis did.</p>
+            <div class="iter-row">
+              <figure><img src="images/aln/create-new-case.jpg" width="1600" height="1078" alt="Create new case form using the same layout as the case information page." loading="lazy" decoding="async"><figcaption>Create a case: the same layout as viewing one.</figcaption></figure>
+              <figure><img src="images/aln/clone-case-modal.jpg" width="1600" height="1078" alt="Clone case dialog that copies court rules and jurisdiction into a new case." loading="lazy" decoding="async"><figcaption>Clone a case: rules and jurisdiction copied over.</figcaption></figure>
+            </div>
+            <p class="iter-text"><strong>One layout for create, view, edit and clone.</strong> A form built for each task could have been more tailored. I reused one case layout instead, so users learn it once, and added Clone Case so they only fill in what is different and retype less.</p>
+          </div>
+
           <section class="gallery" aria-labelledby="aln-gallery-title">
             <h4 class="case-subhead" id="aln-gallery-title">Final UI: real screens from the suite</h4>
             <p class="gallery-intro">High-fidelity screens I designed as the sole UX/UI designer, moving ALN&rsquo;s docketing tools from desktop to a cloud SaaS suite. The same shell, colors and components run across case management, AutoDocket Pro, the Court Rules admin tool and the eFiling Portal.</p>
@@ -553,8 +653,8 @@
           </section>
 
 <section class="impact" aria-labelledby="aln-impact-title">
-            <h4 id="aln-impact-title">Business impact</h4>
-            <p class="impact-note">Each card links a business goal to the design work behind it. I left shortly after launch, before usage metrics were collected, so these are the outcomes the design was built to achieve.</p>
+            <h4 id="aln-impact-title">Design goals &amp; validation</h4>
+            <p class="impact-note">Each card links a business goal to the design decision behind it. I validated the main flows, including rules-based deadlines, with docketing users through clickable prototypes before release.</p>
             <ul class="impact-grid">
               <li><p class="impact-k">Time saved</p><h5>Less retyping, faster deadline entry</h5><p>Court forms open inside the case, already filled with case data. Rules-based deadlines move from many dialogs to one guided flow that previews the whole deadline chain before saving.</p><p class="impact-src ">Design goal</p></li>
               <li><p class="impact-k">Lower support costs</p><h5>One login, one way of working</h5><p>Six products with separate apps and logins became one shell built from shared components. Firms have one interface to learn, and ALN has one to train users on and support.</p><p class="impact-src ">Design goal</p></li>
@@ -576,7 +676,7 @@
           </div>
         </article>
 
-        <article class="case" aria-labelledby="case-oracle">
+        <article class="case" id="oracle-flexcube" aria-labelledby="case-oracle">
           <header class="case-head">
             <p class="case-org">Oracle Financial Services Software, 2012&ndash;2018</p>
             <h3 id="case-oracle">Making core banking accessible and easier to navigate</h3>
@@ -759,14 +859,10 @@
       <div class="wrap">
         <h2 id="skills-title">Skills</h2>
         <dl class="skills">
-          <div><dt>Leadership</dt><dd>Hiring and mentoring, UX strategy, DesignOps, resource and sprint planning, stakeholder workshops</dd></div>
-          <div><dt>Research and UX</dt><dd>User research, usability testing, information architecture, journey mapping, task flows, wireframing, prototyping</dd></div>
-          <div><dt>Systems and UI</dt><dd>Design system governance, design tokens, component libraries, interaction design, typography and color, brand guidelines</dd></div>
-          <div><dt>Accessibility</dt><dd>WCAG 2.2 and 2.1 AA, VPAT and accessibility conformance reports (ACR), Section 508, keyboard and screen reader support, responsive and mobile-first design</dd></div>
-          <div><dt>Design tools</dt><dd>Figma, Adobe XD, Axure RP, Balsamiq, Framer, Principle, Photoshop, Illustrator</dd></div>
-          <div><dt>AI tools</dt><dd>Adobe Firefly, Midjourney, Runway ML, Kling AI, Veo, ElevenLabs, Gemini, ChatGPT</dd></div>
-          <div><dt>Digital learning</dt><dd>Articulate Storyline and Rise 360, Vyond, SCORM, xAPI, LMS compatibility</dd></div>
-          <div><dt>Code and delivery</dt><dd>HTML5, CSS3, JavaScript, Bootstrap, Jira, Confluence, Agile and Lean</dd></div>
+          <div><dt>UX leadership &amp; strategy</dt><dd>Hiring and mentoring designers, UX strategy, DesignOps, sprint and resource planning, stakeholder workshops, user research and usability testing</dd></div>
+          <div><dt>Design systems &amp; UI architecture</dt><dd>Design system governance, design tokens, component libraries, information architecture, data-dense tables and forms, interaction design, web and mobile patterns</dd></div>
+          <div><dt>Accessibility (WCAG 2.2 / VPAT)</dt><dd>WCAG 2.2 and 2.1 AA audits, VPAT and accessibility conformance reports (ACR), Section 508, keyboard and screen reader support, remediation with developers</dd></div>
+          <div><dt>Core stack</dt><dd>Figma, Axure RP and Adobe XD for prototyping, HTML5, CSS3 and JavaScript, Jira and Confluence, Agile delivery, AI-assisted design with ChatGPT, Gemini and Adobe Firefly</dd></div>
         </dl>
       </div>
     </section>
@@ -780,7 +876,6 @@
         </div>
         <ul class="contact-list">
           <li><span>Email</span><a href="mailto:shekhar.suman01@gmail.com">shekhar.suman01@gmail.com</a></li>
-          <li><span>Phone</span><a href="tel:+919019178899">+91 90191 78899</a></li>
           <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/shekhar-suman-82169914/" target="_blank" rel="noopener">View profile<span class="sr-only"> (opens in a new tab)</span></a></li>
           <li><span>Resume</span><a href="https://docs.google.com/document/d/e/2PACX-1vREEOtSHrCykXl74e2tAnBVBd1D0NGBILjSW91tyxRUZAH2UG9ZBqpKZ3Qk6cCUPlUkWGcdfsAhQ33x/pub" target="_blank" rel="noopener">View resume<span class="sr-only"> (opens in a new tab)</span></a></li>
         </ul>
@@ -866,6 +961,56 @@
         if (e.key === 'ArrowLeft') { e.preventDefault(); show(idx - 1); }
       });
       dlg.addEventListener('close', function () { if (last) last.focus(); });
+    })();
+  </script>
+  <script>
+    (function () {
+      // Collapsible galleries: show a preview row, expand on request. Without JS, everything shows.
+      document.querySelectorAll('.gallery').forEach(function (gal, n) {
+        var groups = gal.querySelectorAll('.gallery-group');
+        if (!groups.length) return;
+        var total = gal.querySelectorAll('.gallery-card').length;
+        var wrap = document.createElement('div');
+        wrap.className = 'gallery-more';
+        var btn = document.createElement('button');
+        btn.type = 'button'; btn.className = 'btn gallery-toggle';
+        var id = 'gallery-body-' + n;
+        var body = document.createElement('div');
+        body.id = id; body.className = 'gallery-body';
+        var filters = gal.querySelector('.gallery-filters');
+        if (filters) body.appendChild(filters);
+        groups.forEach(function (g) { body.appendChild(g); });
+        var note = gal.querySelector('.gallery-note');
+        gal.insertBefore(body, note);
+        wrap.appendChild(btn); gal.insertBefore(wrap, note);
+        btn.setAttribute('aria-controls', id);
+        function set(open) {
+          var all = gal.querySelector('[data-filter="all"]');
+          if (!open && all && all.getAttribute('aria-pressed') !== 'true') all.click();
+          gal.classList.toggle('is-collapsed', !open);
+          btn.setAttribute('aria-expanded', String(open));
+          btn.textContent = open ? 'Show fewer screens' : 'Show all ' + total + ' screens';
+        }
+        set(false);
+        btn.addEventListener('click', function () {
+          var open = btn.getAttribute('aria-expanded') !== 'true';
+          set(open);
+          if (!open) gal.scrollIntoView({ block: 'start' });
+        });
+      });
+      // Case switcher: mark the case in view
+      var links = document.querySelectorAll('.case-jump a');
+      if (!('IntersectionObserver' in window) || !links.length) return;
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (!e.isIntersecting) return;
+          links.forEach(function (a) {
+            if (a.getAttribute('href') === '#' + e.target.id) a.setAttribute('aria-current', 'true');
+            else a.removeAttribute('aria-current');
+          });
+        });
+      }, { rootMargin: '-45% 0px -50% 0px' });
+      links.forEach(function (a) { var t = document.querySelector(a.getAttribute('href')); if (t) io.observe(t); });
     })();
   </script>
 </body>
