@@ -74,9 +74,10 @@
     <section class="section" id="work" aria-labelledby="work-title">
       <div class="wrap">
         <h2 id="work-title">Case studies</h2>
-        <p class="section-intro">Four projects covering cloud transformation, design systems, legal workflows and banking.</p>
+        <p class="section-intro">Five projects covering cloud transformation, national library services, design systems, legal workflows and banking.</p>
         <nav class="case-jump" aria-label="Jump to a case study">
           <a href="#think365">THINK365</a>
+          <a href="#legal-deposit">Legal Deposit Libraries</a>
           <a href="#design-system">Design system</a>
           <a href="#aln-cloud">ALN Cloud</a>
           <a href="#oracle-flexcube">Oracle FLEXCUBE</a>
@@ -295,8 +296,176 @@
               <li><strong>Orientation:</strong> every page has a unique title, and result counts are announced when a table is filtered.</li>
             </ul>
           </div>
+          <p class="case-next"><a href="#legal-deposit">Next case study: Legal Deposit Libraries <span aria-hidden="true">&rarr;</span></a></p>
+        </article>
+        <article class="case" id="legal-deposit" aria-labelledby="case-ldl">
+          <header class="case-head">
+            <p class="case-org">MPS Limited (HighWire), 2025&ndash;2026</p>
+            <h3 id="case-ldl">UK Legal Deposit Libraries: one platform to deposit, review and read the nation&rsquo;s publications</h3>
+            <p class="case-summary">By law, UK publishers deposit a copy of everything they publish with six Legal Deposit Libraries, including the British Library. After the 2023 cyber-attack on the British Library took the old deposit portal offline, the libraries needed a secure replacement. As the only UX designer, I designed two connected products: a portal where publishers submit content and library staff review it, and a reading platform used on terminals inside the libraries.</p>
+          </header>
+
+          <dl class="case-highlights">
+            <div><dt>6 libraries, 2 portals</dt><dd>One deposit portal and one reading platform, shared by all six libraries</dd></div>
+            <div><dt>~2,000 terminals</dt><dd>Public and staff reading-room screens across the UK and Ireland</dd></div>
+            <div><dt>WCAG 2.2 AA</dt><dd>Built into both portals, in English and Welsh</dd></div>
+          </dl>
+
+          <figure class="shot shot-real">
+            <img src="images/bl/psp-home.jpg" width="1200" height="869" alt="Home page of the Legal Deposit Library Submissions Portal. A navy header holds the portal name and an English or Cymraeg switch, above a menu with About, Submit Content, Content Dashboard and User Dashboard. The hero explains legal deposit next to a photo of a library building, with an orange Submit Content button, followed by three cards: Easy Submission, Secure Preservation and Track Progress.">
+            <figcaption>Publisher Submission Portal home. Design screen.</figcaption>
+          </figure>
+
+          <div class="case-body">
+            <div class="case-facts">
+              <h4>My role</h4>
+              <p>Sole UX designer. Information architecture, user journeys, user flows, wireframes and visual design for both portals.</p>
+              <h4>Who uses it</h4>
+              <p>Publishers of every size, from self-publishers to university presses. About 240 library staff. Readers on site at the six libraries.</p>
+              <h4>Product scope</h4>
+              <dl class="scope-stats">
+                <div><dt>6</dt><dd>legal deposit libraries</dd></div>
+                <div><dt>2</dt><dd>connected portals</dd></div>
+                <div><dt>~2,000</dt><dd>library terminals</dd></div>
+                <div><dt>~240</dt><dd>library staff users</dd></div>
+              </dl>
+              <dl class="scope-list">
+                <div><dt>Content</dt><dd>Books, journals, music and other material, each with its own sub-types.</dd></div>
+                <div><dt>Ways in</dt><dd>A guided form, a metadata file upload (MARC21 or ONIX) and an automated bulk feed.</dd></div>
+                <div><dt>Files</dt><dd>PDF and ePub, up to 50 files in one upload.</dd></div>
+                <div><dt>Languages</dt><dd>English and Welsh, switchable on every page.</dd></div>
+              </dl>
+            </div>
+            <div class="case-story">
+              <h4>The problem</h4>
+              <p>The old portal was built in-house on SharePoint for small publishers, those producing 50 or fewer titles a year. It didn&rsquo;t suit every publication type and was never widely promoted. After the cyber-attack it could not simply be switched back on.</p>
+              <p>The six libraries wanted more than a rebuild: a service that publishers of every size could use safely, that met modern security, accessibility and performance standards, and that worked for three very different groups of people.</p>
+              <p class="hmw">How might we make depositing a publication feel simple for a self-publisher, give library staff full control of a shared review queue, and let readers find and read content on a shared reading-room terminal?</p>
+              <h4>What I did</h4>
+              <ul>
+                <li><strong>Information architecture.</strong> Structured both portals: menus by user type for the deposit portal, and menus by content type (Books, Journals, Music, Other material) for the reading platform.</li>
+                <li><strong>User journeys.</strong> Mapped how publishers register and deposit, how staff review, and how a reader moves from the library catalogue into the reading platform and back.</li>
+                <li><strong>User flows.</strong> Designed registration, the four-step submission, review and status changes, version history, search and reading.</li>
+                <li><strong>Wireframes.</strong> Turned the requirements agreed in workshops with the six libraries into page templates for both portals.</li>
+                <li><strong>Visual design.</strong> Designed the final screens in line with the libraries&rsquo; existing legal deposit branding, with all six library logos on every page.</li>
+              </ul>
+            </div>
+          </div>
+
+          <h4 class="case-subhead">Three groups with very different needs</h4>
+          <div class="personas">
+            <div>
+              <h5>Publisher</h5>
+              <p>Deposits books, journals or music, often without library or metadata expertise.</p>
+              <p><strong>Needs</strong> a clear form, help when a field is wrong, and a way to see what happened to each deposit.</p>
+              <p><strong>Risk:</strong> giving up on a long form, or sending the wrong file.</p>
+            </div>
+            <div>
+              <h5>Library staff</h5>
+              <p>Approve publishers, review deposits and report on use across six libraries.</p>
+              <p><strong>Needs</strong> a shared queue with filters, assignment, comments, an audit trail and export.</p>
+              <p><strong>Risk:</strong> losing track of who changed what, and when.</p>
+            </div>
+            <div>
+              <h5>Reader in the library</h5>
+              <p>Arrives from the library catalogue on a shared terminal.</p>
+              <p><strong>Needs</strong> fast search, a comfortable reader and an easy way back to the catalogue.</p>
+              <p><strong>Risk:</strong> confusion about what signing in does, or why an item is unavailable.</p>
+            </div>
+          </div>
+
+          <h4 class="case-subhead">How content moves through the platform</h4>
+          <p class="sub-intro">I mapped one journey across both products, so every screen knew where content came from and where it went next.</p>
+          <ol class="steps">
+            <li><h5>Register</h5><p>A publisher applies for an account. Library staff approve or reject it from the User dashboard.</p></li>
+            <li><h5>Submit</h5><p>Choose a content type, add metadata, upload files and confirm, in four clear steps that can be saved as a draft.</p></li>
+            <li><h5>Review</h5><p>Standard publishers&rsquo; deposits go to library staff to approve, edit or reject. Trusted publishers skip the queue.</p></li>
+            <li><h5>Read</h5><p>Approved content appears in the reading platform, where readers search, read, cite and bookmark it on site.</p></li>
+          </ol>
+
+          <h4 class="case-subhead">Key design decisions</h4>
+          <ol class="decisions decisions-tall">
+            <li>
+              <div class="dec-text"><p class="dec-n">Decision 1</p><h5>Start with what you&rsquo;re depositing</h5><p>Each content type needs different metadata, so the submission starts with four plain-language cards (Books, Journals, Music, Other material), each listing what it covers. A four-step progress bar then shows where the publisher is: content type, metadata, content files, confirm.</p></div>
+              <figure class="dec-shot"><img src="images/bl/psp-content-type.jpg" width="1200" height="869" alt="Submit Content, step 1 of 4. A progress bar shows Content type, Metadata, Content files and Confirm submission. Four cards with icons offer Books (monographs, serials, chapters, maps, zines, comics or visual material), Journals (journals, volumes, issues, articles), Music (series, scores, parts) and Other material (including loose leaf)." loading="lazy" decoding="async"></figure>
+            </li>
+            <li>
+              <div class="dec-text"><p class="dec-n">Decision 2</p><h5>Two ways to add metadata</h5><p>Large publishers already have catalogue records; self-publishers don&rsquo;t. Option 1 uploads a metadata file. Option 2 is a form split into Essential (required), Licensing and Book information (both optional), with help on each field. Upload areas say exactly which formats and sizes are accepted, and Save draft is always next to the main action.</p></div>
+              <figure class="dec-shot"><img src="images/bl/psp-upload-files.jpg" width="1020" height="1590" alt="Submit Content, step 3 of 4: Add content files. Three drag-and-drop areas for main content files (PDF and ePub, up to 30 MB), supplementary files and a cover image, each stating supported formats, followed by file upload guidelines and Back, Save Draft and Submit content files buttons." loading="lazy" decoding="async"></figure>
+            </li>
+            <li>
+              <div class="dec-text"><p class="dec-n">Decision 3</p><h5>Check everything before it&rsquo;s sent</h5><p>The last step shows the content type, metadata and every file grouped as main, supplementary and cover image, each with an Edit link back to its step. Terms and conditions are accepted here, once, at the moment they matter.</p></div>
+              <figure class="dec-shot"><img src="images/bl/psp-confirm.jpg" width="1068" height="1580" alt="Confirm Submission page. Cards summarise the content type (Book), the metadata (title, country, publication date, reading room licence, Creative Commons licence, access model) and the content files, with three main files, two supplementary files and one cover image. Each card has an Edit link. A terms and conditions box with an I agree checkbox sits above Back to Editing and Submit content files." loading="lazy" decoding="async"></figure>
+            </li>
+            <li>
+              <div class="dec-text"><p class="dec-n">Decision 4</p><h5>One queue, filtered by the job at hand</h5><p>Staff and publishers share the same content dashboard. Quick filters answer the common questions in one click: assigned to me, pending, drafts, this year. Every column sorts and filters. Staff also see accesses for each of the six libraries and a date-range access total, and can export selected rows.</p></div>
+              <figure class="dec-shot"><img src="images/bl/psp-content-dashboard.jpg" width="1200" height="1114" alt="Content dashboard with quick filter buttons, a search box and an Access reporting panel with start and end dates and a total of 201 accesses. The table has a filter under each column and per-library access columns for BL, TCD, NLS, Bod, UC and NLW." loading="lazy" decoding="async"></figure>
+            </li>
+            <li>
+              <div class="dec-text"><p class="dec-n">Decision 5</p><h5>A record that shows its whole history</h5><p>Each deposit has one page: downloads, comments, who it&rsquo;s assigned to and its status at the top, then the metadata, a version history and an event history that records every field change with its old and new value. Staff can see exactly what changed and who changed it.</p></div>
+              <figure class="dec-shot"><img src="images/bl/psp-content-record.jpg" width="1200" height="1341" alt="Content record for The Celtic Chronicles: Volume I. Download Metadata, Download Content and Comments buttons sit next to Assigned to Sarah Jones with a Reassign Task button. A Metadata panel with a Pending status and Change Status button holds editable fields. Below are a Version History table and an Event History table showing each change with its date, field, previous value and new value." loading="lazy" decoding="async"></figure>
+            </li>
+            <li>
+              <div class="dec-text"><p class="dec-n">Decision 6</p><h5>Search built for library collections</h5><p>Results show the format, content type, authors, date and the parent journal or series. Filters cover publication, content type (a nested list with counts), publisher, language, a year range and author. Long lists such as publishers open in a type-to-filter panel, so thousands of names stay fast. Searches can be saved.</p></div>
+              <figure class="dec-shot"><img src="images/bl/cdp-search.jpg" width="1200" height="1390" alt="Reading platform search results: 7 results found for History, with Sort by and Save search. Filters on the left for Publication, Content type (with nested book series, books, journals, articles, music and other material and their counts), Publisher, Language, Published date and Author. Each result shows a cover, format and type tags, title, authors, year and, where relevant, the parent journal or series." loading="lazy" decoding="async"></figure>
+            </li>
+            <li>
+              <div class="dec-text"><p class="dec-n">Decision 7</p><h5>A reader for long documents on a shared screen</h5><p>Key details and actions (cite, share, terms, supplementary material, bookmark, label) sit above the document. One toolbar handles pages, go to page, search within the text, rotate, zoom, full screen and print. The contents panel can be hidden for more reading space. &ldquo;Return to Library Catalogue&rdquo; is always top left, because that is where readers start.</p></div>
+              <figure class="dec-shot"><img src="images/bl/cdp-reader.jpg" width="1200" height="1397" alt="Reading platform content page. A Return to Library Catalogue link, a search bar and an English or Cymraeg switch sit in the header. The book's title, authors, publisher, year, ISBN, pages and DOI are shown with Cite, Share, View T&amp;Cs, Supplementary Material, Bookmark and Label buttons. Below, a toolbar with page navigation, search within this content, rotate, zoom, full screen and print sits above a contents panel and the document page." loading="lazy" decoding="async"></figure>
+            </li>
+          </ol>
+
+          <h4 class="case-subhead">Accessibility and language from the start</h4>
+          <ul class="tradeoffs">
+            <li><p class="to-k">WCAG 2.2 AA</p><p>Both portals were designed to meet WCAG 2.2 AA, with zoom, rotate and pan in the reader on top of the browser&rsquo;s own text zoom.</p></li>
+            <li><p class="to-k">English and Welsh</p><p>Every screen has an English | Cymraeg switch in the same place, and layouts leave room for longer Welsh labels.</p></li>
+            <li><p class="to-k">Plain, consistent patterns</p><p>The same table, filter, upload and status patterns repeat across both portals, with one date format everywhere.</p></li>
+          </ul>
+
+          <section class="gallery" aria-labelledby="ldl-gallery-title">
+            <h4 class="case-subhead" id="ldl-gallery-title">Screens from both portals</h4>
+            <p class="gallery-intro">13 design screens. Select any screen to see it full size.</p>
+            <div class="gallery-filters" role="group" aria-label="Show screens from">
+              <button type="button" data-filter="all" aria-pressed="true">All</button>
+              <button type="button" data-filter="ldl-psp" aria-pressed="false">Publisher Submission Portal</button>
+              <button type="button" data-filter="ldl-cdp" aria-pressed="false">Reading platform</button>
+            </div>
+            <div class="gallery-group" data-group="ldl-psp">
+              <h5>Publisher Submission Portal</h5>
+              <p>Where publishers register and deposit, and where library staff review, manage users and report.</p>
+              <ul class="gallery-grid">
+                <li><button type="button" class="gallery-card" data-src="images/bl/psp-home.jpg" data-w="1200" data-h="869"><img src="images/bl/psp-home.jpg" width="1200" height="869" alt="" loading="lazy" decoding="async"><span class="gallery-title">Home</span><span class="gallery-desc">What legal deposit means for a publisher, and one clear Submit Content action.</span><span class="sr-only"> (open larger)</span></button></li>
+                <li><button type="button" class="gallery-card" data-src="images/bl/psp-register.jpg" data-w="921" data-h="1645"><img src="images/bl/psp-register.jpg" width="921" height="1645" alt="" loading="lazy" decoding="async"><span class="gallery-title">Register</span><span class="gallery-desc">Apply for an account, and add a new publisher if it isn&rsquo;t listed yet.</span><span class="sr-only"> (open larger)</span></button></li>
+                <li><button type="button" class="gallery-card" data-src="images/bl/psp-content-type.jpg" data-w="1200" data-h="869"><img src="images/bl/psp-content-type.jpg" width="1200" height="869" alt="" loading="lazy" decoding="async"><span class="gallery-title">Choose content type</span><span class="gallery-desc">Step 1 of 4, in plain language.</span><span class="sr-only"> (open larger)</span></button></li>
+                <li><button type="button" class="gallery-card" data-src="images/bl/psp-upload-files.jpg" data-w="1020" data-h="1590"><img src="images/bl/psp-upload-files.jpg" width="1020" height="1590" alt="" loading="lazy" decoding="async"><span class="gallery-title">Add content files</span><span class="gallery-desc">Main files, supplementary files and a cover image.</span><span class="sr-only"> (open larger)</span></button></li>
+                <li><button type="button" class="gallery-card" data-src="images/bl/psp-confirm.jpg" data-w="1068" data-h="1580"><img src="images/bl/psp-confirm.jpg" width="1068" height="1580" alt="" loading="lazy" decoding="async"><span class="gallery-title">Confirm submission</span><span class="gallery-desc">Review everything, edit any step, accept the terms.</span><span class="sr-only"> (open larger)</span></button></li>
+                <li><button type="button" class="gallery-card" data-src="images/bl/psp-content-dashboard.jpg" data-w="1200" data-h="1114"><img src="images/bl/psp-content-dashboard.jpg" width="1200" height="1114" alt="" loading="lazy" decoding="async"><span class="gallery-title">Content dashboard</span><span class="gallery-desc">Quick filters, access reporting and per-library usage.</span><span class="sr-only"> (open larger)</span></button></li>
+                <li><button type="button" class="gallery-card" data-src="images/bl/psp-content-record.jpg" data-w="1200" data-h="1341"><img src="images/bl/psp-content-record.jpg" width="1200" height="1341" alt="" loading="lazy" decoding="async"><span class="gallery-title">Content record</span><span class="gallery-desc">Metadata, version history and event history.</span><span class="sr-only"> (open larger)</span></button></li>
+                <li><button type="button" class="gallery-card" data-src="images/bl/psp-user-dashboard.jpg" data-w="1200" data-h="1120"><img src="images/bl/psp-user-dashboard.jpg" width="1200" height="1120" alt="" loading="lazy" decoding="async"><span class="gallery-title">User dashboard</span><span class="gallery-desc">Pending requests, publishers and trust status for staff.</span><span class="sr-only"> (open larger)</span></button></li>
+              </ul>
+            </div>
+            <div class="gallery-group" data-group="ldl-cdp">
+              <h5>Reading platform</h5>
+              <p>Used on terminals inside the six libraries to search and read deposited content.</p>
+              <ul class="gallery-grid">
+                <li><button type="button" class="gallery-card" data-src="images/bl/cdp-home.jpg" data-w="1200" data-h="770"><img src="images/bl/cdp-home.jpg" width="1200" height="770" alt="" loading="lazy" decoding="async"><span class="gallery-title">Home</span><span class="gallery-desc">Search the collection, with all six libraries&rsquo; logos.</span><span class="sr-only"> (open larger)</span></button></li>
+                <li><button type="button" class="gallery-card" data-src="images/bl/cdp-search.jpg" data-w="1200" data-h="1390"><img src="images/bl/cdp-search.jpg" width="1200" height="1390" alt="" loading="lazy" decoding="async"><span class="gallery-title">Search results</span><span class="gallery-desc">Filters with counts, sorting and saved searches.</span><span class="sr-only"> (open larger)</span></button></li>
+                <li><button type="button" class="gallery-card" data-src="images/bl/cdp-reader.jpg" data-w="1200" data-h="1397"><img src="images/bl/cdp-reader.jpg" width="1200" height="1397" alt="" loading="lazy" decoding="async"><span class="gallery-title">Reader</span><span class="gallery-desc">Contents, search within the text, zoom and rotate.</span><span class="sr-only"> (open larger)</span></button></li>
+                <li><button type="button" class="gallery-card" data-src="images/bl/cdp-book-series.jpg" data-w="1182" data-h="1525"><img src="images/bl/cdp-book-series.jpg" width="1182" height="1525" alt="" loading="lazy" decoding="async"><span class="gallery-title">Book series</span><span class="gallery-desc">Every book in a series, with its cover and year.</span><span class="sr-only"> (open larger)</span></button></li>
+                <li><button type="button" class="gallery-card" data-src="images/bl/cdp-journal-toc.jpg" data-w="1200" data-h="1336"><img src="images/bl/cdp-journal-toc.jpg" width="1200" height="1336" alt="" loading="lazy" decoding="async"><span class="gallery-title">Journal contents</span><span class="gallery-desc">Articles with authors and page ranges.</span><span class="sr-only"> (open larger)</span></button></li>
+              </ul>
+            </div>
+            <p class="gallery-note">Titles, people, publishers and figures in these screens are sample data. The document shown in the reader is placeholder content.</p>
+          </section>
+
+          <div class="case-outcome">
+            <h4>Outcome</h4>
+            <p>Both portals were designed end to end, from information architecture and journeys to final screens, for a platform shared by all six Legal Deposit Libraries. Every template goes to library staff for review and approval before it reaches production.</p>
+          </div>
+
           <p class="case-next"><a href="#design-system">Next case study: Design system <span aria-hidden="true">&rarr;</span></a></p>
         </article>
+
         <article class="case" id="design-system" aria-labelledby="case-mps">
           <header class="case-head">
             <p class="case-org">MPS Limited, 2021&ndash;present</p>
@@ -727,7 +896,7 @@
         <p class="section-intro">Screens are representative and show sample data.</p>
 
         <article class="project project-wide">
-          <img src="images/web/aorn_ux_showcase.jpg" width="1024" height="571" loading="lazy" alt="AORN eGuidelines+ screens on desktop, tablet and phone, covering the home page, guideline navigation, account management and search.">
+          <img src="images/web/aorn_home.jpg" width="930" height="438" loading="lazy" alt="AORN eGuidelines+ home page: the AORN logo, site search and an AI Assistant button above a green navigation bar, with a welcome banner showing a surgical team in an operating room.">
           <div>
             <p class="project-field">Healthcare, MPS Limited</p>
             <h3>AORN eGuidelines+</h3>

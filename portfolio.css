@@ -564,3 +564,7 @@ main:focus { outline: none; }
 .scope-stats div { padding: 14px 14px 12px; background: var(--ink); border-left: 0; border-top: 3px solid #7cc4dc; }
 .scope-stats dt { font-size: 1.625rem; color: #fff; }
 .scope-stats dd { color: #d5e2ea; }
+.project-wide img { border: 1px solid var(--line); box-shadow: 0 2px 4px rgba(16, 42, 58, 0.06), 0 16px 40px rgba(16, 42, 58, 0.12); }
+
+/* Legal Deposit Libraries case study: tall screens in decisions are framed, full screen in the gallery */
+.decisions-tall .dec-shot img { aspect-ratio: 4 / 3; object-fit: cover; object-position: top left; }
