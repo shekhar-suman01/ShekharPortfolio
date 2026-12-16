@@ -568,3 +568,28 @@ main:focus { outline: none; }
 
 /* Legal Deposit Libraries case study: tall screens in decisions are framed, full screen in the gallery */
 .decisions-tall .dec-shot img { aspect-ratio: 4 / 3; object-fit: cover; object-position: top left; }
+
+/* Feedback round 4: profile card, copy email, toast */
+.profile { justify-items: start; gap: 24px; padding: 36px 32px 28px; text-align: left; }
+.profile-photo { width: 168px; height: 168px; box-shadow: 0 0 0 6px var(--surface), 0 0 0 8px var(--accent); margin: 8px 0 4px 8px; }
+.profile-focus { margin-top: 2px; color: var(--muted); font-size: 0.9375rem; }
+.profile-meta { display: grid; gap: 14px; padding-top: 0; }
+.profile-meta li { display: block; padding-block: 0; border-top: 0; }
+.profile-meta li > span:first-child { display: block; margin-bottom: 2px; font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; }
+.copy-email { font: inherit; cursor: pointer; }
+.profile-meta .copy-email { display: flex; width: max-content; align-items: center; min-height: 32px; margin-top: 8px; padding: 2px 12px; border: 1px solid var(--accent); border-radius: 4px; background: transparent; color: var(--accent); font-size: 0.875rem; font-weight: 600; }
+.profile-meta .copy-email:hover { background: var(--tint); }
+.contact-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+.contact-actions .btn-invert { margin-top: 0; }
+.btn-ghost-invert { border-color: #fff; color: #fff; }
+.btn-ghost-invert:hover { background: rgba(255, 255, 255, 0.12); color: #fff; }
+.copy-toast { border: 1px solid #7cc4dc; position: fixed; left: 50%; bottom: 24px; z-index: 50; transform: translate(-50%, 16px); padding: 10px 18px; border-radius: 4px; background: var(--ink); color: #fff; font-weight: 600; box-shadow: 0 8px 24px rgba(16, 42, 58, 0.25); opacity: 0; pointer-events: none; transition: opacity 0.2s, transform 0.2s; }
+.copy-toast:empty { padding: 0; }
+.copy-toast.is-on { opacity: 1; transform: translate(-50%, 0); }
+@media (prefers-reduced-motion: reduce) { .copy-toast { transition: none; } }
+@media print { .copy-email, .copy-toast { display: none; } }
+@media (max-width: 860px) {
+  .profile { gap: 16px 20px; padding: 0; }
+  .profile-photo { width: 88px; height: 88px; margin: 6px; box-shadow: 0 0 0 4px var(--bg), 0 0 0 6px var(--accent); }
+  .profile-meta { display: none; }
+}
